@@ -1,0 +1,63 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+font-family: 'Times New Roman', Times, serif;
+background:black;
+min-height:100vh;
+color:#333;
+}
+
+/* ROOT APP */
+
+#root{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+}
+
+/* LINKS */
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+/* BOTÕES PADRÃO */
+
+button{
+font-family:'Poppins', sans-serif;
+cursor:pointer;
+border:none;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+/* SCROLLBAR ESTILOSA */
+
+::-webkit-scrollbar{
+width:8px;
+}
+
+::-webkit-scrollbar-track{
+background:#f5f5f5;
+}
+
+::-webkit-scrollbar-thumb{
+background:white;
+border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+background:white;
+}
